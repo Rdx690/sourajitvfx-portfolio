@@ -1836,6 +1836,51 @@ button:focus-visible,a:focus-visible{outline-color:#ff7184}
 }
 </style>
 
+
+<!-- SOURAJITVFX V3: animated premium creator theme -->
+<style id="sourajitvfx-v3-motion">
+:root{
+ --bg:#070708!important;--bg2:#0d0d10!important;--panel:rgba(18,18,21,.82)!important;
+ --text:#f7f7f8!important;--muted:#a6a6ad!important;--accent:#ff3048!important;
+ --accent2:#ffffff!important;--line:rgba(255,255,255,.12)!important;
+ --glow:rgba(255,48,72,.22)!important;
+}
+html{scroll-behavior:smooth;background:#070708}
+body{background:radial-gradient(ellipse at 50% 0%,rgba(255,48,72,.11),transparent 36%),#070708!important;color:#f7f7f8!important}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;
+ background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+ background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+::selection{background:#ff3048;color:white}
+a,button{ -webkit-tap-highlight-color:transparent}
+a{transition:color .25s ease,transform .25s ease}
+button,.btn,.button{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+button:active,.btn:active,.button:active{transform:scale(.97)}
+header,nav,.navbar,.nav-container{backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important}
+.hero,.hero-section,.hero-card,.profile-card{animation:v3Rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hero img,.hero-image,.profile-image,.avatar,.logo img{animation:v3Float 5s ease-in-out infinite;filter:drop-shadow(0 12px 32px rgba(255,48,72,.18))}
+h1,h2,h3{color:#fff!important;text-wrap:balance}
+h1{animation:v3Rise .8s .08s both}
+section{scroll-margin-top:90px}
+.card,.project-card,.tool-card,.service-card,.glass-card{border-color:rgba(255,255,255,.12)!important;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018))!important;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.card:hover,.project-card:hover,.tool-card:hover,.service-card:hover,.glass-card:hover{transform:translateY(-6px);border-color:rgba(255,48,72,.55)!important;box-shadow:0 18px 55px rgba(255,48,72,.10)}
+button,.btn,.button,.cta{border-color:rgba(255,48,72,.48)!important}
+button:hover,.btn:hover,.button:hover,.cta:hover{box-shadow:0 0 28px rgba(255,48,72,.22)}
+.nav-link.active,.active{color:#ff5266!important}
+::-webkit-scrollbar{width:7px}::-webkit-scrollbar-track{background:#080809}::-webkit-scrollbar-thumb{background:linear-gradient(#ff3048,#8c1728);border-radius:9px}
+.v3-reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.2,1)}
+.v3-reveal.v3-visible{opacity:1;transform:translateY(0)}
+.v3-orbit{position:relative}
+.v3-orbit:after{content:"";position:absolute;inset:-8px;border:1px solid rgba(255,48,72,.35);border-radius:inherit;animation:v3Pulse 3s ease-in-out infinite;pointer-events:none}
+@keyframes v3Rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes v3Float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes v3Pulse{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.8;transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.v3-reveal{opacity:1;transform:none}}
+@media(max-width:600px){body:before{background-size:34px 34px}.card:hover,.project-card:hover,.tool-card:hover{transform:none}}
+</style>
+<script>
+(()=>{const boot=()=>{const nodes=document.querySelectorAll('section,.project-card,.tool-card,.service-card,.glass-card');nodes.forEach((el,i)=>{if(!el.classList.contains('v3-reveal'))el.classList.add('v3-reveal')});if(!('IntersectionObserver'in window)){nodes.forEach(el=>el.classList.add('v3-visible'));return}const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v3-visible');io.unobserve(e.target)}}),{threshold:.08});nodes.forEach(el=>io.observe(el));};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot()})();
+</script>
+
 </head>
 <body>
 
